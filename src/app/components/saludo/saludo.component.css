@@ -1,0 +1,28 @@
+.saludo-box {
+  background: white;
+  border: 2px solid #667eea;
+  border-radius: 12px;
+  padding: 1.5rem 2rem;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.15);
+}
+
+.saludo-box h1 {
+  margin: 0 0 1rem 0;
+  color: #1a1a2e;
+  font-size: 1.5rem;
+}
+
+.saludo-box button {
+  background: #667eea;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.25rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.saludo-box button:hover {
+  background: #5a6fd6;
+}
